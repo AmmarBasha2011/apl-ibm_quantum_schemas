@@ -1,20 +1,20 @@
 {
-  "name": "ibm_quantum_schemas",
-  "package": "ibm-quantum-schemas",
-  "version": "1.0.0",
-  "title": "مكتبة ibm_quantum_schemas — مكتبة ibm_quantum_schemas للغة APL للغة APL",
-  "description": "مكتبة ibm_quantum_schemas للغة APL. كلمات عربية للغة APL تلف حزمة ibm_quantum_schemas.",
-  "entry": "ibm_quantum_schemas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ibm-quantum-schemas"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ibm_quantum_schemas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ibm_quantum_schemas"
+ "name": "ibm_quantum_schemas",
+ "package": "ibm-quantum-schemas",
+ "version": "1.0.0",
+ "title": "مكتبة ibm_quantum_schemas للغة APL",
+ "description": "مكتبة ibm_quantum_schemas للغة APL. كلمات عربية للغة APL تلف حزمة ibm_quantum_schemas.",
+ "entry": "ibm_quantum_schemas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ibm-quantum-schemas"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ibm_quantum_schemas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ibm_quantum_schemas"
 }
